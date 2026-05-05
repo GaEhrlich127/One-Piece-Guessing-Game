@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>One Piece Character Game</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════════════ PAUSE OVERLAY -->
+  <div id="pause-overlay" class="hidden">
+    <div class="pause-box">
+      <p>Continue Playing</p>
+      <button id="unpause-btn">▶ Resume</button>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════════════ HEADER -->
+  <header id="game-header">
+
+    <!-- Score (left) -->
+    <div id="score-panel">
+      <div id="score-display"><span id="score-correct">0</span>/<span id="score-total">0</span></div>
+      <div id="remaining-display">Remaining: <span id="remaining-count">0</span></div>
+    </div>
+
+    <!-- Current name + navigation (center) -->
+    <div id="name-panel">
+      <button id="prev-btn" class="nav-btn" title="">&#8592;</button>
+      <div id="current-name">Loading…</div>
+      <button id="next-btn" class="nav-btn" title="">&#8594;</button>
+    </div>
+
+    <!-- Timer + pause (right) -->
+    <div id="timer-panel">
+      <div id="timer-display">00:00</div>
+      <button id="pause-btn">&#10074;&#10074;</button>
+    </div>
+
+  </header>
+
+  <!-- ═══════════════════════════════════════════════ BODY -->
+  <div id="game-body">
+
+    <!-- Filter sidebar (left) -->
+    <aside id="filter-panel">
+      <h2>Filters</h2>
+      <button id="clear-filters-btn">Clear All</button>
+      <input type="text" id="filter-search" placeholder="Search organizations…" autocomplete="off" />
+      <label id="all-toggle-label"><input type="checkbox" id="all-toggle" checked /> Show All</label>
+      <div id="filter-tree"></div>
+    </aside>
+
+    <!-- Character grid (right) -->
+    <main id="character-grid"></main>
+
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
