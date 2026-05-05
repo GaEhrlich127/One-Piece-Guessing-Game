@@ -1,6 +1,10 @@
+# Initial Disclaimer
+
+This is a project I made to get more used to agentic development, inspired by Sporcle puzzles but with a much larger scope of characters. I plan to return to it at a later point and turn this into a more thorough web-game with a leaderboard, but for now it's scoped for local play.
+
 # One Piece Character Recognition Game
 
-A vibe-coded browser-based character recognition game built from One Piece World Top 100 popularity poll data. Click the correct character image to match a given name — race the clock and see how many you can get right.
+A browser-based character recognition game built from One Piece World Top 100 popularity poll data. Click the correct character image to match a given name — race the clock and see how many you can get right.
 
 ## Features
 
